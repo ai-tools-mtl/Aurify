@@ -2,7 +2,7 @@
 
 English · [中文](README.md) · [Documentation index](../README.md)
 
-For users with DeepSeek Harness Desktop or a compatible dsh host. Configure a working model and API key in the host first; Aurify includes no model. Compatibility branches target the 0.1.5-rc through 0.1.6-alpha host lines; this documentation update did not retest the version matrix.
+For users with DeepSeek Harness Desktop or a compatible dsh host. Configure a working model and API key in the host first; Aurify includes no model. Compatibility branches target the 0.2.2-rc host line (0.2.2-rc.5 verified end-to-end in a real headless run on 2026-11-19); the 0.2.3-alpha line is an upstream breaking release and is not yet adapted.
 
 See the [repository README](../../README.md) for source versions. GitHub Release, npm/PyPI and the marketplace publish independently; check the version in your chosen channel.
 

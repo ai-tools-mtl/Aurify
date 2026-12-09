@@ -1,0 +1,13 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 128 128" role="img" aria-label="Aurify">
+  <defs>
+    <linearGradient id="aurify-gold" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#f6cd55"/>
+      <stop offset="1" stop-color="#c4881c"/>
+    </linearGradient>
+  </defs>
+  <!-- 点石成金：圆环为石，三角为器，金点为点化 -->
+  <rect width="128" height="128" rx="28" fill="#15171c"/>
+  <circle cx="64" cy="64" r="42" fill="none" stroke="url(#aurify-gold)" stroke-width="6"/>
+  <path d="M64 34 L93 88 H35 Z" fill="none" stroke="url(#aurify-gold)" stroke-width="6" stroke-linejoin="round"/>
+  <circle cx="64" cy="71" r="9" fill="url(#aurify-gold)"/>
+</svg>
