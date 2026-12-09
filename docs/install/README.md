@@ -2,7 +2,7 @@
 
 [English](INSTALL-NEW-PROFILE.md) · [文档索引](../README.md)
 
-适用于已安装 DeepSeek Harness 桌面版或兼容 dsh 宿主的用户。先配置宿主可用的模型与 API Key；插件不附带模型。宿主兼容代码面向 0.1.5-rc 至 0.1.6-alpha 线，本次文档整理未重新实测版本矩阵。
+适用于已安装 DeepSeek Harness 桌面版或兼容 dsh 宿主的用户。先配置宿主可用的模型与 API Key；插件不附带模型。宿主兼容代码面向 0.2.2-rc 线（0.2.2-rc.5 已于 2026-11-19 以 headless 真实全流程实测）；0.2.3-alpha 线是上游破坏性更新，尚未适配。
 
 源码版本见[仓库首页](../../README.md)。GitHub Release、npm/PyPI 和插件市场分别发布；选用哪条安装路线，就核对该渠道实际版本。
 

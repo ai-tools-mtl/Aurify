@@ -56,6 +56,9 @@
       "platform": "web"
     }
   },
+  "engines": {
+    "dsh": ">=0.2.2-rc.1"
+  },
   "scripts": {
     "bundle": "tsdown",
     "watch": "tsdown --watch"
