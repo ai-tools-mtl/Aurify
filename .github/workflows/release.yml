@@ -122,8 +122,6 @@ jobs:
       - name: Publish npm packages
         id: npm
         continue-on-error: true
-        outputs:
-          failed: ${{ steps.npm.outputs.failed }}
         env:
           NPM_TOKEN: ${{ secrets.NPM_TOKEN }}
         run: |
@@ -154,8 +152,6 @@ jobs:
       - name: Publish to PyPI
         id: pypi
         continue-on-error: true
-        outputs:
-          failed: ${{ steps.pypi.outputs.failed }}
         env:
           UV_PUBLISH_TOKEN: ${{ secrets.PYPI_API_TOKEN }}
         run: |
@@ -181,11 +177,13 @@ jobs:
 
       # ---- GitHub Release（dist 全量附件；notes 取自 CHANGELOG 对应版本节）----
       - name: Prepare release notes
+        env:
+          VERSION: ${{ needs.build-and-test.outputs.version }}
         run: |
           python3 scripts/extract-release-notes.py "$VERSION" > release-notes.md || true
           # CHANGELOG 尚无该版本节时的兜底占位
           if [ ! -s release-notes.md ]; then
-            printf 'Aurify %s\n\n发布说明见仓库 CHANGELOG.md。\n' "$TAG" > release-notes.md
+            printf 'Aurify %s\n\n发布说明见仓库 CHANGELOG.md。\n' "v$VERSION" > release-notes.md
           fi
       - name: Create GitHub release
         env:
